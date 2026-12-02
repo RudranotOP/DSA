@@ -7,6 +7,7 @@ Daily dsa grind
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RudranotOP/DSA/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RudranotOP/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RudranotOP/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RudranotOP/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -22,6 +23,7 @@ Daily dsa grind
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RudranotOP/DSA/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/RudranotOP/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RudranotOP/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Stack
@@ -79,11 +81,13 @@ Daily dsa grind
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RudranotOP/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/RudranotOP/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RudranotOP/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RudranotOP/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
@@ -93,6 +97,7 @@ Daily dsa grind
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RudranotOP/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
@@ -156,4 +161,12 @@ Daily dsa grind
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/RudranotOP/DSA/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
