@@ -90,6 +90,7 @@ Daily dsa grind
 | [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RudranotOP/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RudranotOP/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RudranotOP/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
@@ -169,4 +170,8 @@ Daily dsa grind
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/RudranotOP/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
