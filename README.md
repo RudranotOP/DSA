@@ -12,6 +12,7 @@ Daily dsa grind
 | [1357-apply-discount-every-n-orders](https://github.com/RudranotOP/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RudranotOP/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/RudranotOP/DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/RudranotOP/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RudranotOP/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RudranotOP/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RudranotOP/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -27,6 +28,7 @@ Daily dsa grind
 | [0001-two-sum](https://github.com/RudranotOP/DSA/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/RudranotOP/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/RudranotOP/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RudranotOP/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RudranotOP/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Stack
@@ -139,6 +141,7 @@ Daily dsa grind
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/RudranotOP/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/RudranotOP/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RudranotOP/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Database
