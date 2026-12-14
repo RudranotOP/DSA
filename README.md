@@ -11,6 +11,7 @@ Daily dsa grind
 | [1352-product-of-the-last-k-numbers](https://github.com/RudranotOP/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RudranotOP/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RudranotOP/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RudranotOP/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/RudranotOP/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/RudranotOP/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RudranotOP/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -81,6 +82,7 @@ Daily dsa grind
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RudranotOP/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RudranotOP/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RudranotOP/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/RudranotOP/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
 |  |
@@ -199,4 +201,8 @@ Daily dsa grind
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/RudranotOP/DSA/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RudranotOP/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
