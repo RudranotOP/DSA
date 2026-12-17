@@ -24,6 +24,7 @@ Daily dsa grind
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/RudranotOP/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RudranotOP/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/RudranotOP/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/RudranotOP/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/RudranotOP/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/RudranotOP/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -145,6 +146,7 @@ Daily dsa grind
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RudranotOP/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/RudranotOP/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
