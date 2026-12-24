@@ -82,6 +82,7 @@ Daily dsa grind
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/RudranotOP/DSA/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/RudranotOP/DSA/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/RudranotOP/DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RudranotOP/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RudranotOP/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -239,4 +240,8 @@ Daily dsa grind
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RudranotOP/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RudranotOP/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
