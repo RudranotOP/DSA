@@ -83,6 +83,7 @@ Daily dsa grind
 | ------- |
 | [0002-add-two-numbers](https://github.com/RudranotOP/DSA/tree/master/0002-add-two-numbers) |
 | [0319-bulb-switcher](https://github.com/RudranotOP/DSA/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/RudranotOP/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/RudranotOP/DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RudranotOP/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RudranotOP/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -140,6 +141,7 @@ Daily dsa grind
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/RudranotOP/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/RudranotOP/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RudranotOP/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -211,6 +213,7 @@ Daily dsa grind
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/RudranotOP/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/RudranotOP/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/RudranotOP/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
@@ -244,4 +247,8 @@ Daily dsa grind
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/RudranotOP/DSA/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/RudranotOP/DSA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
