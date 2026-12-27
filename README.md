@@ -92,6 +92,7 @@ Daily dsa grind
 | [3360-stone-removal-game](https://github.com/RudranotOP/DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RudranotOP/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RudranotOP/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/RudranotOP/DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -136,6 +137,7 @@ Daily dsa grind
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RudranotOP/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RudranotOP/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RudranotOP/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/RudranotOP/DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/RudranotOP/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
@@ -182,6 +184,7 @@ Daily dsa grind
 | [3360-stone-removal-game](https://github.com/RudranotOP/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RudranotOP/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/RudranotOP/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/RudranotOP/DSA/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
