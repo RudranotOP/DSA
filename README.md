@@ -203,6 +203,7 @@ Daily dsa grind
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/RudranotOP/DSA/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/RudranotOP/DSA/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -280,4 +281,8 @@ Daily dsa grind
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/RudranotOP/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RudranotOP/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
